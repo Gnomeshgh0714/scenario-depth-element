@@ -1,0 +1,92 @@
+{
+  "schema_version": "1.0",
+  "purpose": "研究方法蒸馏，不是重新训练模型；来源事实须另由具体行业客户/测试/运营证据支持",
+  "reading_status": "基于原始学习清单记录的公开研报学习要点；未独立取得的完整报告不得称已全文精读",
+  "method_cards": [
+    {
+      "id": "M01",
+      "report": "McKinsey, Humanoid robots: Crossing the chasm from concept to commercial reality (2025)",
+      "reading_state": "原清单标注全文可读",
+      "analytical_move": "从可见任务表现追查可靠性、安全、持续运转与单位成本的约束",
+      "questions": [
+        "任务现场的验收条件是什么？",
+        "限制持续运行的因素是否有客户现场证据？"
+      ],
+      "do_not_transfer": "示意小时数、成本估计不作为跨行业门槛"
+    },
+    {
+      "id": "M02",
+      "report": "CAICT/Tsinghua 等，《具身智能发展报告（2026年）》",
+      "reading_state": "原清单仅确认公开解读；全文未取得",
+      "analytical_move": "分开模型测试、演示、客户试运行与真实生产作业",
+      "questions": [
+        "测试环境与客户环境是否一致？",
+        "客户是否披露连续使用结果？"
+      ],
+      "do_not_transfer": "不能推断未读全文的样本、指标和结论"
+    },
+    {
+      "id": "M03",
+      "report": "IDC 全球人形机器人跟踪公开解读 (2026)",
+      "reading_state": "原清单仅确认官方博客解读",
+      "analytical_move": "区分销售/出货结构与使用场景的实证作业深度",
+      "questions": [
+        "出货是否具有对应客户作业记录？",
+        "采用率的分母是什么？"
+      ],
+      "do_not_transfer": "市场出货量不可代替现场运行和渗透率"
+    },
+    {
+      "id": "M04",
+      "report": "Frost & Sullivan,《2026全球人形机器人市场研究报告》公开解读",
+      "reading_state": "原清单仅确认官方公开页面",
+      "analytical_move": "先统一产品类型、场景分类和销售/收入统计事件定义",
+      "questions": [
+        "产品配置与客户任务是否属于可比单元？",
+        "销量、订单、安装和作业是否混用？"
+      ],
+      "do_not_transfer": "公开页面的前瞻观点不可当客户现场证据"
+    },
+    {
+      "id": "M05",
+      "report": "Morgan Stanley IM, Embodied AI and the Rise of Humanoid Robots (2026)",
+      "reading_state": "原清单标注5页PDF可读",
+      "analytical_move": "把未来场景机会与已兑现的客户作业区分，并列可反驳条件",
+      "questions": [
+        "这是机会假设还是已观测事实？",
+        "什么新证据会推翻规模化预测？"
+      ],
+      "do_not_transfer": "投资预测不自动升级应用阶段"
+    },
+    {
+      "id": "M06",
+      "report": "IFR, Humanoid Robots – Vision and Reality (2025)",
+      "reading_state": "原清单仅确认公开说明；全文需注册",
+      "analytical_move": "先定义人形机器人范围，再区分潜在通用能力与实际可执行任务",
+      "questions": [
+        "技术分类是否一致？",
+        "是否用工业机器人总量代替人形机器人？"
+      ],
+      "do_not_transfer": "不可补写未获得的全文内容"
+    },
+    {
+      "id": "M07",
+      "report": "McKinsey, Turning humanoid supply chain constraints into billion-dollar wins (2026)",
+      "reading_state": "原清单标注发布页及全文可读",
+      "analytical_move": "仅在有关联的现场证据存在时，将零部件与维护供应限制转译为任务运行约束",
+      "questions": [
+        "该组件约束是否真实影响特定客户现场？",
+        "是否误将通用BOM痛点套用所有场景？"
+      ],
+      "do_not_transfer": "不把整机供应链综述代替客户现场调查"
+    }
+  ],
+  "argument_contract": {
+    "observation": "具体客户、任务、地点、时间及可追溯事实（来源原件）",
+    "mechanism": "解释为什么形成该观察结果，明确 verified / hypothesis；未证实只作假设",
+    "alternative": "至少一个可能解释或混杂因素，不能以‘没有数据’代替解释",
+    "implication": "可从观察推导的行业含义，限于支持的行业/客户/任务范围",
+    "test_next": "下一步能够支持或推翻解释的可观测数据",
+    "source_ids": "所有场景事实和机制判断必须关联真实行业来源；研报方法ID仅说明研究动作，不作为案例事实"
+  }
+}

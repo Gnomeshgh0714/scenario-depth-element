@@ -1,0 +1,82 @@
+{
+  "schema_version": "1.0",
+  "industry": {
+    "name": "",
+    "scope": "",
+    "product_category": "",
+    "geography": "",
+    "observation_window": ""
+  },
+  "takeaway": "",
+  "lede": "",
+  "scope_note": "",
+  "interpretation": [],
+  "sources": [
+    {
+      "source_id": "",
+      "publisher": "",
+      "title": "",
+      "published_at": "未披露",
+      "accessed_at": "",
+      "url": "",
+      "source_type": ""
+    }
+  ],
+  "scenes": [
+    {
+      "scene_id": "",
+      "scene_name": "",
+      "product": "",
+      "task": "",
+      "customer": "",
+      "environment": "",
+      "geography": "",
+      "observation_window": "",
+      "phase": "unknown",
+      "payment_status": "unknown",
+      "axes": {
+        "task": {
+          "state": "unknown",
+          "statement": "待核实",
+          "source_ids": []
+        },
+        "operation": {
+          "state": "unknown",
+          "statement": "待核实",
+          "source_ids": []
+        },
+        "commercial": {
+          "state": "unknown",
+          "statement": "待核实",
+          "source_ids": []
+        }
+      },
+      "events": [],
+      "metrics": []
+    }
+  ],
+  "claims": [
+    {
+      "claim_id": "",
+      "text": "",
+      "fact_ids": [],
+      "source_ids": [],
+      "scope": ""
+    }
+  ],
+  "arguments": [
+    {
+      "argument_id": "",
+      "scene_ids": [],
+      "source_ids": [],
+      "method_ids": [],
+      "observation": "",
+      "mechanism": "",
+      "mechanism_status": "hypothesis",
+      "alternative": "",
+      "implication": "",
+      "test_next": "",
+      "display_claim": ""
+    }
+  ]
+}

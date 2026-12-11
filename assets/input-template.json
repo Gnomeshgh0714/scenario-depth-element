@@ -1,0 +1,67 @@
+{
+  "industry": {
+    "name": "",
+    "scope": "",
+    "product_category": "",
+    "geography": "",
+    "observation_window": ""
+  },
+  "scenes": [
+    {
+      "scene_id": "",
+      "scene_name": "",
+      "task": "",
+      "customer_type": "",
+      "work_environment": "",
+      "product_configuration": "",
+      "geography": "",
+      "observation_window": "",
+      "events": [
+        {
+          "event_type": "",
+          "event_date": "",
+          "observed_fact": "",
+          "source_id": ""
+        }
+      ],
+      "task_performance": {
+        "metric": "",
+        "value": null,
+        "unit": "",
+        "sample_size": null,
+        "test_environment": "",
+        "source_id": ""
+      },
+      "operations": {
+        "runtime_hours": null,
+        "runtime_period": "",
+        "human_intervention": null,
+        "maintenance": "",
+        "source_id": ""
+      },
+      "commercial": {
+        "payment_status": "unknown",
+        "unit_task_economics": null,
+        "repeat_purchase": "unknown",
+        "source_id": ""
+      },
+      "penetration": {
+        "numerator": null,
+        "denominator": null,
+        "scope": "",
+        "source_id": ""
+      }
+    }
+  ],
+  "sources": [
+    {
+      "source_id": "",
+      "publisher": "",
+      "title": "",
+      "publication_date": "",
+      "url_or_file": "",
+      "source_type": "",
+      "locator": ""
+    }
+  ]
+}

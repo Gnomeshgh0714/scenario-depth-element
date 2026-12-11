@@ -1,0 +1,176 @@
+{
+  "schema_version": "1.1",
+  "id": "scenario-depth",
+  "name": "场景化应用深度",
+  "status": "initial_design_implemented_beta",
+  "research_question": "同一类产品在不同场景中，哪些已经形成可持续的真实使用，哪些仍停留在展示或试点，差别由什么造成？",
+  "engineering_subdimension": "6.3 场景化应用深度",
+  "question_map": [
+    {
+      "id": "Q011",
+      "role": "core",
+      "use": "划分具体应用场景与任务"
+    },
+    {
+      "id": "Q036",
+      "role": "core",
+      "use": "核实使用频次、时长和生命周期"
+    },
+    {
+      "id": "Q047",
+      "role": "core",
+      "use": "识别可验证的性能、成本和规模化约束"
+    },
+    {
+      "id": "Q167",
+      "role": "conditional",
+      "use": "存在同口径分母时计算分场景渗透率"
+    },
+    {
+      "id": "Q224",
+      "role": "supporting",
+      "use": "连接产品、客户行业和项目类型"
+    },
+    {
+      "id": "Q166",
+      "role": "conditional",
+      "use": "存在明确目标客群分母时计算目标客群渗透率"
+    }
+  ],
+  "question_mapping_reason": "工程学总表的6.3没有同名原子问题组；本元素跨应用分类、使用行为、技术约束、渗透率和客户匹配问题形成一个场景作业深度判断。",
+  "applicability": {
+    "recommended": "场景间真实使用深度差异明显，且有可追溯的客户现场、任务表现或持续运营证据，足以比较场景及解释差异。",
+    "optional": "只有一个资料充分的场景或多个场景证据不完全可比，但仍可形成有边界的案例分析。",
+    "not_applicable": "缺乏实质场景差异，或只有发布会、宣传视频、出货和订单信息，无法核实现场任务及使用。"
+  },
+  "evidence_requirements": {
+    "required": [
+      "产品和场景口径：具体任务、客户类型、作业环境、产品配置、地区、观察时间",
+      "每个入页场景至少一条可追溯的阶段事实及原始来源；若要判断哪些场景进入真实作业，至少一个场景须有客户现场任务或运行证据",
+      "区分展示、试点、常态作业、跨客户复制所依据的事件和日期",
+      "有比较结论时记录同口径场景之间的任务、运行或商业证据"
+    ],
+    "supporting": [
+      "任务成功率、吞吐量、节拍、质量与人工干预率，含样本量和测试环境",
+      "运行小时、可用率、故障及维护、连续观察期",
+      "付费合同、收入、续购、单位任务成本或客户侧经济性",
+      "场景渗透率的分子、分母和统计范围"
+    ]
+  },
+  "analysis_actions": [
+    {
+      "id": "normalize_scenes",
+      "definition": "将宽泛行业场景细化为可比较的产品—任务—客户环境单元"
+    },
+    {
+      "id": "trace_evidence",
+      "definition": "区分供应商陈述、客户确认、独立测试和实际运营记录，并保留来源及时间"
+    },
+    {
+      "id": "assess_three_axes",
+      "definition": "分别判断任务能力、现场运行和商业验证，缺项保持unknown，不合成单一分数"
+    },
+    {
+      "id": "compare_constraints",
+      "definition": "解释场景差异来自产品能力、可靠性、安全、流程适配、成本或客户需求中的哪些可证因素"
+    },
+    {
+      "id": "write_claims",
+      "definition": "用有来源的事实支撑场景格局、领先/受限场景及其机制，不把预测写成已实现结果"
+    },
+    {
+      "id": "learn_argument_methods",
+      "definition": "按参考清单蒸馏可核验的论证动作，不把参考研报行业预测当客户使用证据"
+    },
+    {
+      "id": "argument_chain",
+      "definition": "每个场景以观察事实—机制（核实或假设）—竞争性解释—行业含义—下一检验组织观点并关联行业一手来源"
+    }
+  ],
+  "output": {
+    "page_template": "scenario-depth-matrix",
+    "page_structure": "一个核心判断；左侧三轴场景证据矩阵；右侧呈现有来源的差异机制判断及范围；完整论证与反证路径在analysis.json。",
+    "planned_files": [
+      "assessment.json",
+      "analysis.json",
+      "page-fragment.json",
+      "page-fragment.html",
+      "page.html",
+      "validation.json"
+    ],
+    "current_files": [
+      "SKILL.md",
+      "element.json",
+      "scripts/build.py",
+      "tests/test_skill.py",
+      "assets/humanoid-case-20261118.json",
+      "references/method.md",
+      "references/learning-reports.md",
+      "references/argument-playbook.json",
+      "references/writing-workflow.md",
+      "assets/input-v1.template.json"
+    ]
+  },
+  "overlap": [
+    {
+      "topic": "场景分类或需求页",
+      "boundary": "本页比较实际作业深度，不只罗列场景和需求"
+    },
+    {
+      "topic": "技术路线页",
+      "boundary": "本页只引用影响现场任务的技术约束，不评价完整技术路线优劣"
+    },
+    {
+      "topic": "市场规模与渗透率页",
+      "boundary": "本页可引用同口径分场景渗透率，不做总市场预测"
+    },
+    {
+      "topic": "商业模式与成本页",
+      "boundary": "本页评估客户场景的付费和单位任务经济性，不拆解整机BOM"
+    }
+  ],
+  "suggested_position": "场景分类或需求页之后、市场预测或趋势页之前；由主报告结构最终确定",
+  "open_design_points": [
+    "视觉模板目前按最多三行比较更适配；四至五场景需要单页视觉回归或拆页",
+    "真实机器人20页报告原件未取得；合并是可选，不是初版核心",
+    "研报方法学习通过文本契约与人工/AI研究步骤执行，构建脚本不联网、不自动精读全文；因果语义需人工审阅",
+    "跨行业未开展充分实证验证"
+  ],
+  "workflow": {
+    "stages": [
+      {
+        "id": "research",
+        "name": "Research",
+        "purpose": "调查场景、原始事实、三轴状态、阶段以及可比场景差异和影响因素",
+        "outputs": [
+          "assessment.json",
+          "scene_evidence"
+        ]
+      },
+      {
+        "id": "analysis",
+        "name": "Analysis",
+        "purpose": "综合研究事实、解释关键差异并形成有证据的观点和行业含义",
+        "outputs": [
+          "analysis.json"
+        ]
+      },
+      {
+        "id": "delivery",
+        "name": "Delivery",
+        "purpose": "标准化出页、结构与证据校验、语义和视觉验收",
+        "outputs": [
+          "page-fragment.json",
+          "page.html",
+          "validation.json"
+        ]
+      }
+    ],
+    "shared_resources": [
+      "references/learning-reports.md",
+      "references/argument-playbook.json"
+    ],
+    "shared_resources_usage": "方法参考贯穿 Research 与 Analysis，不设置独立的研报学习关卡",
+    "notes": "历史 analysis_actions 属于阶段内部方法，不是流程层级；现有 arguments 五段式字段仍由代码结构性验证"
+  }
+}

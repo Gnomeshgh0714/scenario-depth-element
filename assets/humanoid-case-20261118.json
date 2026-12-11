@@ -1,0 +1,316 @@
+{
+  "schema_version": "1.0",
+  "industry": {
+    "name": "具身智能人形机器人行业研究",
+    "scope": "工业与仓储人形机器人现场作业案例，跨制造商对照",
+    "product_category": "工业具身智能人形机器人",
+    "geography": "中国及美国",
+    "observation_window": "截至2026-11-18"
+  },
+  "takeaway": "仓储周转箱已有持续合同作业，汽车焊装有量化生产试点；国产厂内搬运仍以公开实训证据为主",
+  "lede": "同类产品落地应区分能执行任务、能融入日常流程及能形成付费合同。以下比较证据阶段，不按跨产品数据排成熟度名次。",
+  "scope_note": "不同任务、产品与观察期不可直接排名；未公开的运行、付费与复购数据记为 unknown。",
+  "interpretation": [
+    "仓储：GXO 自2024年签多年RaaS，单场地累计搬运超10万周转箱；新站点部署计划在2027年，不计已复制。",
+    "焊装：BMW 的 Figure 02 完成约1,250小时产线作业，仍由宝马定义为有期限的生产试点。",
+    "厂内协同：Walker S1 在比亚迪现场实训，但公开页没有可比成功率、持续工时或付费金额。"
+  ],
+  "sources": [
+    {
+      "source_id": "S01",
+      "publisher": "GXO × Agility",
+      "title": "GXO and Agility Robotics Expand Partnership to Accelerate Deployment of Humanoids in U.S. Operations",
+      "published_at": "2026-10-26",
+      "accessed_at": "2026-11-18",
+      "url": "https://www.agilityrobotics.com/content/gxo-and-agility-robotics-expand-partnership-to-accelerate-deployment-of-humanoids-in-u-s-operations",
+      "source_type": "客户与供应商联合公告"
+    },
+    {
+      "source_id": "S02",
+      "publisher": "BMW Group",
+      "title": "BMW Group to deploy humanoid robots in production in Germany for the first time",
+      "published_at": "2026-02-27",
+      "accessed_at": "2026-11-18",
+      "url": "https://newsroom.bmwgroup.com/global/bmw-group-to-deploy-humanoid-robots-in-production-in-germany-for-the-first-time",
+      "source_type": "客户官方公告"
+    },
+    {
+      "source_id": "S03",
+      "publisher": "优必选官网",
+      "title": "人形机器人解决方案 · 工业合作案例",
+      "published_at": "未披露",
+      "accessed_at": "2026-11-18",
+      "url": "https://www.ubtrobot.com/cn/humanoid/solutions/industry",
+      "source_type": "供应商官网陈述"
+    }
+  ],
+  "scenes": [
+    {
+      "scene_id": "SC01",
+      "scene_name": "仓储周转箱",
+      "product": "Digit · GXO",
+      "task": "仓库周转箱→输送线",
+      "customer": "GXO",
+      "environment": "美国佐治亚州运营仓库",
+      "geography": "美国",
+      "observation_window": "2024-06至2026-10",
+      "phase": "routine_operation",
+      "independent_customers": 1,
+      "payment_status": "paid_contract",
+      "axes": {
+        "task": {
+          "state": "supported",
+          "statement": "累计搬运＞10万箱",
+          "source_ids": [
+            "S01"
+          ]
+        },
+        "operation": {
+          "state": "supported",
+          "statement": "2024以来现场作业",
+          "source_ids": [
+            "S01"
+          ]
+        },
+        "commercial": {
+          "state": "supported",
+          "statement": "多年RaaS合同",
+          "source_ids": [
+            "S01"
+          ]
+        }
+      },
+      "events": [
+        {
+          "type": "commercial_contract",
+          "date": "2024-06",
+          "fact": "GXO与Agility签订多年RaaS协议并开始现场部署",
+          "source_id": "S01"
+        },
+        {
+          "type": "observed_task_count",
+          "date": "2026-10-26",
+          "fact": "GXO Flowery Branch现场累计搬运超过100,000个周转箱",
+          "source_id": "S01"
+        },
+        {
+          "type": "future_plan",
+          "date": "2026-10-26",
+          "fact": "另两处GXO地点计划2027年部署，尚不计入已复制",
+          "source_id": "S01"
+        }
+      ],
+      "metrics": [
+        {
+          "metric": "cumulative_totes_lower_bound",
+          "value": 100000,
+          "unit": "个以上",
+          "scope": "仅GXO Flowery Branch一个客户场地的累计任务",
+          "source_id": "S01"
+        }
+      ]
+    },
+    {
+      "scene_id": "SC02",
+      "scene_name": "汽车车身焊装",
+      "product": "Figure 02 · BMW",
+      "task": "板件抓取、定位焊接夹具",
+      "customer": "BMW Group",
+      "environment": "Spartanburg车身车间",
+      "geography": "美国",
+      "observation_window": "2025年约10个月的试点",
+      "phase": "customer_pilot",
+      "payment_status": "unknown",
+      "axes": {
+        "task": {
+          "state": "supported",
+          "statement": "＞9万件板件定位",
+          "source_ids": [
+            "S02"
+          ]
+        },
+        "operation": {
+          "state": "supported",
+          "statement": "约1,250小时班次",
+          "source_ids": [
+            "S02"
+          ]
+        },
+        "commercial": {
+          "state": "unknown",
+          "statement": "合同/复购未披露",
+          "source_ids": []
+        }
+      },
+      "events": [
+        {
+          "type": "client_pilot",
+          "date": "2025",
+          "fact": "BMW披露Figure 02在既有生产线上完成十个月限定试点",
+          "source_id": "S02"
+        },
+        {
+          "type": "runtime",
+          "date": "2026-02-27",
+          "fact": "披露累计约1,250运行小时、超过90,000部件",
+          "source_id": "S02"
+        }
+      ],
+      "metrics": [
+        {
+          "metric": "components_lower_bound",
+          "value": 90000,
+          "unit": "件以上",
+          "scope": "Spartanburg试点期累计板件",
+          "source_id": "S02"
+        },
+        {
+          "metric": "runtime_approx",
+          "value": 1250,
+          "unit": "小时约",
+          "scope": "Spartanburg约十个月试点",
+          "source_id": "S02"
+        }
+      ]
+    },
+    {
+      "scene_id": "SC03",
+      "scene_name": "汽车厂内物流",
+      "product": "Walker S1 · 比亚迪",
+      "task": "厂内搬运与AMR协同",
+      "customer": "比亚迪",
+      "environment": "汽车工厂搬运现场",
+      "geography": "中国",
+      "observation_window": "截至2026-11-18的官网公开描述",
+      "phase": "customer_pilot",
+      "payment_status": "unknown",
+      "axes": {
+        "task": {
+          "state": "partial",
+          "statement": "搬运及协同实训",
+          "source_ids": [
+            "S03"
+          ]
+        },
+        "operation": {
+          "state": "partial",
+          "statement": "厂内实训，时长不详",
+          "source_ids": [
+            "S03"
+          ]
+        },
+        "commercial": {
+          "state": "unknown",
+          "statement": "付费/复购未披露",
+          "source_ids": []
+        }
+      },
+      "events": [
+        {
+          "type": "customer_training",
+          "date": "未披露",
+          "fact": "供应商官网称Walker S1进入比亚迪工厂执行搬运任务实训并与多类无人设备协同",
+          "source_id": "S03"
+        }
+      ],
+      "metrics": []
+    }
+  ],
+  "claims": [
+    {
+      "claim_id": "C01",
+      "text": "具体仓储任务中已出现可追溯的多年度商业运营与累计搬运量",
+      "source_ids": [
+        "S01"
+      ],
+      "scope": "GXO单客户仓库",
+      "fact_ids": [
+        "SC01"
+      ]
+    },
+    {
+      "claim_id": "C02",
+      "text": "汽车焊装有可观测持续班次的生产试点，不可自动等同跨客户常态部署",
+      "source_ids": [
+        "S02"
+      ],
+      "scope": "宝马Spartanburg十个月试点",
+      "fact_ids": [
+        "SC02"
+      ]
+    },
+    {
+      "claim_id": "C03",
+      "text": "国产车厂搬运公开资料仍缺跨场景可比的连续运营指标",
+      "source_ids": [
+        "S03"
+      ],
+      "scope": "优必选官网比亚迪案例",
+      "fact_ids": [
+        "SC03"
+      ]
+    }
+  ],
+  "arguments": [
+    {
+      "argument_id": "A01",
+      "scene_ids": [
+        "SC01"
+      ],
+      "source_ids": [
+        "S01"
+      ],
+      "method_ids": [
+        "M01",
+        "M03"
+      ],
+      "observation": "GXO 与 Agility 的周转箱搬运已具多年 RaaS 合同及可追溯累计处理量，观察到持续客户现场使用。",
+      "mechanism": "标准化重复搬运任务可能更容易嵌入已有仓储流程并核验成果；现有公开来源尚不能独立识别这一机制的因果贡献。",
+      "mechanism_status": "hypothesis",
+      "alternative": "持续合同及搬运量也可能与客户特定流程集成、项目资源投入和现场条件有关，尚不能推广到其他仓库。",
+      "implication": "仓储周转箱可作为研究持续部署的具体切入口，但跨独立客户复制尚待证据。",
+      "test_next": "收集跨独立客户的连续运营时间、人工干预率及单位任务成本，检验流程标准化解释。",
+      "display_claim": "仓储｜标准重复任务可能更便于持续作业，但单客户实绩不能证明普遍可复制。"
+    },
+    {
+      "argument_id": "A02",
+      "scene_ids": [
+        "SC02"
+      ],
+      "source_ids": [
+        "S02"
+      ],
+      "method_ids": [
+        "M01",
+        "M02"
+      ],
+      "observation": "宝马 Figure 02 披露约1,250小时和超过9万件板件处理，但官方仍界定为有期限的生产试点。",
+      "mechanism": "真实车身工艺中的节拍、安全与夹具接口可能增加持续常态化部署的验证要求；当前试点材料并未量化每一约束的影响。",
+      "mechanism_status": "hypothesis",
+      "alternative": "试点状态也可能主要受客户预设试验周期、整车厂采购流程或产品迭代安排影响，不一定是机器人性能瓶颈。",
+      "implication": "不能仅凭累计操作时长把生产试点升级为常态生产，更不能推定付费复购。",
+      "test_next": "核实试点后的正式生产合同、生产节拍达标率、安全事件和重复部署。",
+      "display_claim": "焊装｜产线节拍、安全与工艺集成可能提高常态化门槛；仍需试点后验证。"
+    },
+    {
+      "argument_id": "A03",
+      "scene_ids": [
+        "SC03"
+      ],
+      "source_ids": [
+        "S03"
+      ],
+      "method_ids": [
+        "M02",
+        "M04"
+      ],
+      "observation": "优必选公开资料描述 Walker S1 在比亚迪厂内搬运与 AMR 协同训练，未提供可比较持续运行或付费指标。",
+      "mechanism": "与已有 AMR 和工厂流程协同可能构成部署所需的集成工作；现有供应商自述不足以证明该机制限制了常态作业。",
+      "mechanism_status": "hypothesis",
+      "alternative": "公开指标缺失可能只是披露策略差异，而不表示现场运行或商业化必然弱于其他案例。",
+      "implication": "该案例可以证明特定协同任务的现场试训线索，但不能据披露不足判定产品能力或商业失败。",
+      "test_next": "获取客户侧运行日期、每班处理量、人工接管频率、付费和复购披露。",
+      "display_claim": "厂内协同｜AMR流程集成或是部署条件；公开缺持续数据不能认定失败。"
+    }
+  ]
+}
